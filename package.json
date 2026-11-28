@@ -1,17 +1,26 @@
 {
-  "name": "frontend-ecommerce-app",
+  "name": "product-catalog-app",
   "version": "1.0.0",
   "private": true,
+  "description": "Client-side mini storefront built with Next.js 14, TypeScript, Formik + Yup and Framer Motion.",
+  "author": "Abdullah Alam (https://github.com/abdullah-alam-dev)",
+  "license": "MIT",
+  "homepage": "https://abdullah-alam-dev.github.io/product-catalog-app/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abdullah-alam-dev/product-catalog-app.git"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "next lint"
+    "preview": "npx --yes serve@14 out",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
   },
   "dependencies": {
     "formik": "^2.4.4",
     "framer-motion": "^11.1.8",
-    "next": "14.2.5",
+    "next": "14.2.35",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "yup": "^1.2.0"
@@ -21,7 +30,7 @@
     "@types/react": "^18.3.4",
     "@types/react-dom": "^18.3.0",
     "eslint": "^8.57.0",
-    "eslint-config-next": "14.2.5",
+    "eslint-config-next": "14.2.35",
     "typescript": "^5.6.2"
   }
 }
