@@ -1,5 +1,8 @@
 <div align="center">
 
+<img src="docs/readme/hero.svg" width="100%" alt="Animated Nova Market storefront: swaying awning, floating product cards and a bouncing cart"/>
+
+
 # 🛍️ Nova Market
 ### *A tiny storefront with the manners of a big one.*
 
@@ -15,6 +18,8 @@
 | 🧺 12 seeded products | ⌨️ Press `/` to search | ↩️ Undo everywhere | 📱 Responsive to 320px | 💾 Zero backend |
 |:---:|:---:|:---:|:---:|:---:|
 | the demo never starts empty | instant, across every field | delete a product or cart line, take it back | dialogs become bottom sheets | localStorage, synced across tabs |
+
+<img src="docs/readme/search.svg" width="100%" alt="Animated search bar typing with a blinking caret and matching product cards"/>
 
 ## [▶ Open the live storefront](https://abdullah-alam-dev.github.io/product-catalog-app/)
 
@@ -148,6 +153,8 @@ Reset the demo data by clearing the site's `localStorage`, or delete every produ
 **Deployment:** static export (`output: "export"`) deployed by [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) on every push to `main`, building with `GITHUB_PAGES=true` so `basePath`/`assetPrefix` become `/product-catalog-app`. Local development serves from `/`. Forking? Enable **Settings → Pages → Source: GitHub Actions** and update the repo name in `next.config.mjs`.
 
 ---
+
+<img src="docs/readme/divider.svg" width="100%" alt=""/>
 
 ## ⚖️ Honest scope
 
